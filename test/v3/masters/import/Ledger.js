@@ -1,7 +1,7 @@
 import { importLedger } from "../../../../src/index.js";
 
 const run = async () => {
-    const res = await importLedger("aa2");
+    const res = await importLedger("aa6");
 
     console.log("Sample:", res);
 };
