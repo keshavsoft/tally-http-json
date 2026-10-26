@@ -1,1 +1,4 @@
-export { default, noCompany, tdl, fromCollection, importLedger } from "./v6/index.js";
+export {
+    default, noCompany, tdl,
+    fromCollection, importLedger, deleteLedger
+} from "./v6/index.js";

@@ -20,10 +20,10 @@ id: All Masters
     {
       "metadata": {
         "type": "Ledger",
-        "action": "create",
-        "name": "aa5"
+        "action": "Delete",
+        "name": "aa2"
       },
-      "name": "aa5",
+      "name": "aa2",
       "parent": "Sundry Debtors"
     }
   ]
